@@ -1,0 +1,5 @@
+streamlit>=1.40,<2
+openai>=2,<3
+pydantic>=2,<3
+anthropic>=0.84,<2
+google-genai>=1,<3
